@@ -1,22 +1,38 @@
 {
-    "version": "1.2.1",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/cdobratz/AzGuard/releases/download/v1.2.1/azguard_1.2.1_windows_amd64.zip",
-            "bin": [
-                "azguard.exe"
-            ],
-            "hash": "2accb472bb558908249e86195c3ee3f2e5e3a21dd0d21c0a22f762b026b8dbfd"
-        },
-        "arm64": {
-            "url": "https://github.com/cdobratz/AzGuard/releases/download/v1.2.1/azguard_1.2.1_windows_arm64.zip",
-            "bin": [
-                "azguard.exe"
-            ],
-            "hash": "f152d227aa5589f07d00db998c49d3e7422acf6a7ea747a087bedab4e958f7a3"
-        }
+  "version": "1.2.1",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/cdobratz/AzGuard/releases/download/v1.2.1/azguard_1.2.1_windows_amd64.zip",
+      "bin": [
+        "azguard.exe"
+      ],
+      "hash": "2accb472bb558908249e86195c3ee3f2e5e3a21dd0d21c0a22f762b026b8dbfd"
     },
-    "homepage": "https://azguard.dev",
-    "license": "MIT",
-    "description": "Find and clean up forgotten and AI-agent-created cloud resources on Azure and AWS."
+    "arm64": {
+      "url": "https://github.com/cdobratz/AzGuard/releases/download/v1.2.1/azguard_1.2.1_windows_arm64.zip",
+      "bin": [
+        "azguard.exe"
+      ],
+      "hash": "f152d227aa5589f07d00db998c49d3e7422acf6a7ea747a087bedab4e958f7a3"
+    }
+  },
+  "homepage": "https://azguard.dev",
+  "license": "MIT",
+  "description": "Find and clean up forgotten and AI-agent-created cloud resources on Azure and AWS.",
+  "checkver": {
+    "github": "https://github.com/cdobratz/AzGuard"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/cdobratz/AzGuard/releases/download/v$version/azguard_$version_windows_amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/cdobratz/AzGuard/releases/download/v$version/azguard_$version_windows_arm64.zip"
+      }
+    },
+    "hash": {
+      "url": "https://github.com/cdobratz/AzGuard/releases/download/v$version/checksums.txt"
+    }
+  }
 }
